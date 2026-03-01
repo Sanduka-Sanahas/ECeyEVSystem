@@ -1,0 +1,468 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|c:\\users\\user\\desktop\\akisha\\eceyevsystem\\eceyevsystem\\vehiclemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\vehiclemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\manufacturedvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\manufacturedvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\private buyer form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\private buyer form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\automotive company form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\automotive company form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\customertypeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\customertypeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\order details form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\order details form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\order details form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\order details form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\vehiclemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\vehiclemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\private buyer form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\private buyer form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\logisticform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\logisticform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\manufacturedvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\manufacturedvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\paymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\paymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\vehiclemodel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\vehiclemodel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\summaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\summaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\summaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\summaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\summaryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\summaryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\logisticform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\logisticform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\automotive company form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\automotive company form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\customertypeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\customertypeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\automotive company form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\automotive company form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\eceyevsystem\\mainmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\mainmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 383,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Automotive Company Form.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Automotive Company Form.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Automotive Company Form.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Automotive Company Form.cs",
+              "RelativeToolTip": "ECeyEVSystem\\Automotive Company Form.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAYwDUAAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T17:20:53.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\OrderForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\OrderForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\OrderForm.cs",
+              "RelativeToolTip": "ECeyEVSystem\\OrderForm.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAawDIAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:08:53.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VehicleModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\VehicleModel.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\VehicleModel.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\VehicleModel.cs",
+              "RelativeToolTip": "ECeyEVSystem\\VehicleModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T15:15:50.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Private Buyer Form.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Private Buyer Form.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Private Buyer Form.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Private Buyer Form.cs",
+              "RelativeToolTip": "ECeyEVSystem\\Private Buyer Form.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAYwCQAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:06:00.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerTypeForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\CustomerTypeForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\CustomerTypeForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\CustomerTypeForm.cs",
+              "RelativeToolTip": "ECeyEVSystem\\CustomerTypeForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:51:18.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManufacturedVehicle.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\ManufacturedVehicle.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\ManufacturedVehicle.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\ManufacturedVehicle.cs",
+              "RelativeToolTip": "ECeyEVSystem\\ManufacturedVehicle.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAkwDYAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T17:25:57.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\MainMenu.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\MainMenu.cs",
+              "RelativeToolTip": "ECeyEVSystem\\MainMenu.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:46:37.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\OrderForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\OrderForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\OrderForm.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\OrderForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T17:11:08.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Order Details Form.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Order Details Form.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Order Details Form.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Order Details Form.cs",
+              "RelativeToolTip": "ECeyEVSystem\\Order Details Form.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAuwCAAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:47:36.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order Details Form.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Order Details Form.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Order Details Form.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Order Details Form.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\Order Details Form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T15:22:10.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VehicleModel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\VehicleModel.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\VehicleModel.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\VehicleModel.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\VehicleModel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:38:38.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Private Buyer Form.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Private Buyer Form.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Private Buyer Form.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Private Buyer Form.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\Private Buyer Form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T15:44:09.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Login.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Login.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Login.cs",
+              "RelativeToolTip": "ECeyEVSystem\\Login.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:24:39.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LogisticForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\LogisticForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\LogisticForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\LogisticForm.cs",
+              "RelativeToolTip": "ECeyEVSystem\\LogisticForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:16:27.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ManufacturedVehicle.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\ManufacturedVehicle.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\ManufacturedVehicle.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\ManufacturedVehicle.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\ManufacturedVehicle.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:20:07.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\PaymentForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\PaymentForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\PaymentForm.cs",
+              "RelativeToolTip": "ECeyEVSystem\\PaymentForm.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAlwBgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:38:56.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\MainMenu.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\MainMenu.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\MainMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:29:36.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VehicleModel.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\VehicleModel.Designer.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\VehicleModel.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\VehicleModel.Designer.cs",
+              "RelativeToolTip": "ECeyEVSystem\\VehicleModel.Designer.cs",
+              "ViewState": "AQIAABMBAAAAAAAAAAAtwCwBAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:59:44.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LogisticForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\LogisticForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\LogisticForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\LogisticForm.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\LogisticForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:05:59.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SummaryForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\SummaryForm.Designer.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\SummaryForm.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\SummaryForm.Designer.cs*",
+              "RelativeToolTip": "ECeyEVSystem\\SummaryForm.Designer.cs*",
+              "ViewState": "AQIAAFsAAAAAAAAAAAAIwHMAAABQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:29:42.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SummaryForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\SummaryForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\SummaryForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\SummaryForm.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\SummaryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:44:49.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SummaryForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\SummaryForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\SummaryForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\SummaryForm.cs",
+              "RelativeToolTip": "ECeyEVSystem\\SummaryForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:52:35.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CustomerTypeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\CustomerTypeForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\CustomerTypeForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\CustomerTypeForm.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\CustomerTypeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:49:32.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Login.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Login.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Login.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:16:29.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Automotive Company Form.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Automotive Company Form.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Automotive Company Form.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Automotive Company Form.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\Automotive Company Form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:59:22.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Automotive Company Form.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Automotive Company Form.Designer.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Automotive Company Form.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Automotive Company Form.Designer.cs",
+              "RelativeToolTip": "ECeyEVSystem\\Automotive Company Form.Designer.cs",
+              "ViewState": "AQIAAIgBAAAAAAAAAAAtwKEBAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T17:21:17.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Program.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\Program.cs",
+              "RelativeToolTip": "ECeyEVSystem\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T17:26:11.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MainMenu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\MainMenu.Designer.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\MainMenu.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Akisha\\ECeyEVSystem\\ECeyEVSystem\\MainMenu.Designer.cs",
+              "RelativeToolTip": "ECeyEVSystem\\MainMenu.Designer.cs",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAYwHwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:40:27.461Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 17,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

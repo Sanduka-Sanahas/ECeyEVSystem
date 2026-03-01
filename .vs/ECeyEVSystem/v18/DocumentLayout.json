@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|c:\\users\\ferod\\onedrive\\desktop\\uni new assignment\\database design and development\\eceyevsystem\\eceyevsystem\\eceyevsystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|c:\\users\\ferod\\onedrive\\desktop\\uni new assignment\\database design and development\\eceyevsystem\\eceyevsystem\\eceyevsystem\\logisticform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\logisticform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\eceyevsystem\\customertypeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\customertypeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\eceyevsystem\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\eceyevsystem\\manufacturedvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\manufacturedvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\eceyevsystem\\order details form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\order details form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|c:\\users\\ferod\\onedrive\\desktop\\uni new assignment\\database design and development\\eceyevsystem\\eceyevsystem\\eceyevsystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2425161-FA44-45A5-8D7C-D1648F30F268}|ECeyEVSystem\\ECeyEVSystem.csproj|solutionrelative:eceyevsystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 383,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ManufacturedVehicle.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\ManufacturedVehicle.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\ManufacturedVehicle.cs",
+              "ToolTip": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\ManufacturedVehicle.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\ManufacturedVehicle.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:11:11.01Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\MainMenu.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\MainMenu.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\MainMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:11:11.015Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerTypeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\CustomerTypeForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\CustomerTypeForm.cs",
+              "ToolTip": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\CustomerTypeForm.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\CustomerTypeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:11:11.03Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogisticForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\LogisticForm.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\LogisticForm.cs",
+              "ToolTip": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\LogisticForm.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\LogisticForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:26:37.841Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\Login.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Login.cs",
+              "ToolTip": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\Login.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:21:14.44Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order Details Form.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\Order Details Form.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Order Details Form.cs",
+              "ToolTip": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\Order Details Form.cs [Design]",
+              "RelativeToolTip": "ECeyEVSystem\\Order Details Form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:11:10.997Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\Login.cs",
+              "RelativeDocumentMoniker": "ECeyEVSystem\\Login.cs",
+              "ToolTip": "C:\\Users\\FeroD\\OneDrive\\Desktop\\Uni New Assignment\\Database Design and Development\\ECeyEVSystem\\ECeyEVSystem\\ECeyEVSystem\\Login.cs",
+              "RelativeToolTip": "ECeyEVSystem\\Login.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAhwBoAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:14:08.417Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

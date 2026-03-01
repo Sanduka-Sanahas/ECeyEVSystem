@@ -1,0 +1,42 @@
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\bin\Debug\ECeyEVSystem.exe.config
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\bin\Debug\ECeyEVSystem.exe
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\bin\Debug\ECeyEVSystem.pdb
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.CustomerType.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.AutomotiveCompanyForm.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.Login.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.LogisticForm.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.MainMenu.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.OrderForm.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.PaymentForm.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.PrivateBuyerForm.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.Properties.Resources.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.SummaryForm.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.exe
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.pdb
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.VehicleModel.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.OrderDetail.resources
+C:\Users\User\Desktop\Akisha\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.ManufacturedVehicle.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\bin\Debug\ECeyEVSystem.exe.config
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\bin\Debug\ECeyEVSystem.exe
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\bin\Debug\ECeyEVSystem.pdb
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.csproj.AssemblyReference.cache
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.CustomerType.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.AutomotiveCompanyForm.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.OrderDetail.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.VehicleModel.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.Login.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.LogisticForm.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.MainMenu.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.OrderForm.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.PaymentForm.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.PrivateBuyerForm.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.Properties.Resources.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.SummaryForm.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.ManufacturedVehicle.resources
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.csproj.GenerateResource.cache
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.csproj.CoreCompileInputs.cache
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.exe
+C:\Users\FeroD\OneDrive\Desktop\Uni New Assignment\Database Design and Development\ECeyEVSystem\ECeyEVSystem\ECeyEVSystem\obj\Debug\ECeyEVSystem.pdb
